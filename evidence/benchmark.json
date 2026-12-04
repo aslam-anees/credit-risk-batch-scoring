@@ -1,0 +1,69 @@
+{
+  "platform": "macOS-27.0-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.14",
+  "model_id": "sgc-rf-v1-3ccc3a4125ac",
+  "batches": [
+    {
+      "warm_batch": {
+        "runs": 101,
+        "rows_per_run": 200,
+        "p50_ms": 8.572666003601626,
+        "p95_ms": 9.190834003675263,
+        "p99_ms": 10.616416002449114,
+        "median_rows_per_second": 23329.965254213123
+      },
+      "new_process": {
+        "runs": 11,
+        "rows_per_run": 200,
+        "p50_ms": 769.2219169985037,
+        "p95_ms": 840.6217295014358,
+        "p99_ms": 868.2189458988432,
+        "median_rows_per_second": 260.0029920889384
+      }
+    },
+    {
+      "warm_batch": {
+        "runs": 101,
+        "rows_per_run": 2000,
+        "p50_ms": 22.757250000722706,
+        "p95_ms": 23.82950000173878,
+        "p99_ms": 38.164166995557025,
+        "median_rows_per_second": 87884.08089450552
+      },
+      "new_process": {
+        "runs": 11,
+        "rows_per_run": 2000,
+        "p50_ms": 779.8111669981154,
+        "p95_ms": 824.9412709956232,
+        "p99_ms": 839.1560541953368,
+        "median_rows_per_second": 2564.7234672196396
+      }
+    },
+    {
+      "warm_batch": {
+        "runs": 101,
+        "rows_per_run": 10000,
+        "p50_ms": 81.75179200043203,
+        "p95_ms": 97.357667000324,
+        "p99_ms": 101.29370799404569,
+        "median_rows_per_second": 122321.47767411818
+      },
+      "new_process": {
+        "runs": 11,
+        "rows_per_run": 10000,
+        "p50_ms": 853.3153329990455,
+        "p95_ms": 878.6984585021855,
+        "p99_ms": 892.319558901363,
+        "median_rows_per_second": 11718.997202188075
+      }
+    }
+  ],
+  "cpu": "Apple M4",
+  "model_only_200": {
+    "repetitions": 5,
+    "vector_p50_ms": 6.575999999768101,
+    "row_by_row_p50_ms": 982.6269999975921,
+    "median_speedup": 149.42624696354073
+  }
+}

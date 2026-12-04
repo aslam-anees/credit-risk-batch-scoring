@@ -1,0 +1,30 @@
+{
+  "model_id": "sgc-rf-v1-3ccc3a4125ac",
+  "records": 200,
+  "volume_ok": true,
+  "psi": {
+    "purpose": 0.07657440840960701,
+    "risk_score": 0.06657014083101997,
+    "amount": 0.06039699928595567,
+    "present_residence": 0.04012535388693653,
+    "employment_duration": 0.039406722299778554,
+    "telephone": 0.0385012310892786,
+    "property": 0.027623503255185422,
+    "savings": 0.021417126437583332,
+    "credit_history": 0.021414433932001098,
+    "status": 0.019822040939748976,
+    "number_credits": 0.01932258172229802,
+    "duration": 0.016592434865033104,
+    "job": 0.014433271679865068,
+    "other_installment_plans": 0.013316864015550893,
+    "installment_rate": 0.007468289156727231,
+    "other_debtors": 0.005073014268453726,
+    "people_liable": 0.004931011002507201,
+    "housing": 0.0034604915244334034
+  },
+  "review_rate": 0.69,
+  "novel_category_rate": 0.0,
+  "quality_route_rate": 0.0,
+  "investigate": [],
+  "candidate_alerts": []
+}
